@@ -42,4 +42,5 @@ First of all, application is written on Ubuntu/Linux OS. If you want to deploy i
 
 `curl localhost:80`
  
+10 be sure, that db login and password are corrected in conf/config.yaml file!
  
