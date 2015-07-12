@@ -37,6 +37,7 @@ Architecture of the application:
 2. I'd love to use not templates but XSLT for web-pages.
 3. Let's use Varnish! Why should we load application if we can show already loaded not changed page?
 4. If it's many queries at the same time to the application we can use anyevent based twiggy web-server instead of starman
+5. Logs! If application is highloaded I'd prefer to use facebook developed Thrift/Scribe protocol.
 
 ## Summing
 
